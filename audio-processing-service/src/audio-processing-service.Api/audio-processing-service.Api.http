@@ -1,0 +1,6 @@
+@audio_processing_service_Api_HostAddress = http://localhost:5084
+
+GET {{audio_processing_service_Api_HostAddress}}/api/audio/00000000-0000-0000-0000-000000000000
+Accept: application/json
+
+###

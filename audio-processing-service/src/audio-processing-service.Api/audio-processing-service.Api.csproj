@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>audio_processing_service.Api</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="8.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\audio-processing-service.Application\audio-processing-service.Application.csproj" />
+    <ProjectReference Include="..\audio-processing-service.Infrastructure\audio-processing-service.Infrastructure.csproj" />
+    <ProjectReference Include="..\audio-processing-service.Adapters\audio-processing-service.Adapters.csproj" />
+  </ItemGroup>
+
+</Project>
